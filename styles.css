@@ -132,7 +132,7 @@ h1 { font-size: clamp(2.6rem, 5.4vw, 5.2rem); }
 
 .copy {
   position: absolute; left: max(16px, 6vw); top: 50%; transform: translateY(-50%);
-  width: min(44vw, 600px); z-index: 3;
+  width: min(44vw, 600px); z-index: 3; will-change: opacity, translate;
 }
 .settle-copy { opacity: 0; pointer-events: none; width: min(34vw, 460px); }
 .hero-name {

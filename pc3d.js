@@ -1387,7 +1387,7 @@ function buildScene(wrap, build, n) {
     { dpr: 1.25, ao: false, dof: true, shadow: 1024 },
     { dpr: 1.5, ao: true, dof: true, shadow: 2048 },
   ];
-  let tier = -1, maxTier = mobile ? 0 : 2, dofOn = false, samples = [], goodWindows = 0, lastTierChange = 0;
+  let tier = -1, maxTier = mobile ? 0 : 1, dofOn = false, samples = [], goodWindows = 0, lastTierChange = 0;
   function setTier(t) {
     t = Math.max(0, Math.min(maxTier, t));
     if (t === tier) return;
@@ -1411,13 +1411,14 @@ function buildScene(wrap, build, n) {
   }
   function sampleFrame(ms) {
     samples.push(ms);
-    if (samples.length < 45) return;
+    if (samples.length < 30) return;
     const med = samples.sort((a, b) => a - b)[samples.length >> 1];
     samples = [];
-    if (med > 24 && tier > 0) {
+    // Anything slower than ~60fps while scrolling reads as stutter, so drop early and climb cautiously
+    if (med > 17.5 && tier > 0) {
       maxTier = tier - 1;
       setTier(tier - 1);
-    } else if (med < 18 && tier < maxTier && performance.now() - lastTierChange > 3000 && ++goodWindows >= 2) {
+    } else if (med < 11 && tier < maxTier && performance.now() - lastTierChange > 3000 && ++goodWindows >= 2) {
       setTier(tier + 1);
     }
   }
