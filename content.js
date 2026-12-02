@@ -10,23 +10,23 @@ window.CONTENT = {
   roles: ["PCs", "web apps", "art", "beats"],
   intro: "I take systems apart until I understand them, then engineer my own, from hand-built PCs to a full-stack AI web platform. Scroll and watch it come together.",
   heroStats: [
-    { v: "2", k: "PCs built" },
+    { v: "3+", k: "PCs built" },
     { v: "1", k: "platform shipped" },
     { v: "3", k: "university courses" },
   ],
 
   settleLines: ["Engineered,", "shipped, crafted."],
-  settleIntro: "Two custom PCs, a live AI-powered platform, a two-year art piece and a drum cover. Pick one to see how it was made.",
+  settleIntro: "Custom PCs, a live AI-powered platform, a two-year art piece and a drum cover. Pick one to see how it was made.",
 
   about: {
-    bio: "I'm Arush, a senior at Irvington High in Fremont, and I learn by building. I take systems apart until I understand how they work, then engineer something of my own. That approach led me to hand-build two PCs and to design and ship CarAdvisor, a full-stack car research platform with an AI assistant that I've refined across 172 commits. I've studied architectural engineering at UC Berkeley, sustainable energy at Johns Hopkins and design at CCA, and I spent two years planning and crafting a pair of moss landscapes, frames included. Away from the screen, I play drums, basketball, ping pong and tennis.",
+    bio: "I'm Arush, a senior at Irvington High in Fremont, and I learn by building. I take systems apart until I understand how they work, then engineer something of my own. That approach led me to hand-build several custom PCs and to design and ship CarAdvisor, a full-stack car research platform with an AI assistant that I've refined across 172 commits. I've studied architectural engineering at UC Berkeley, sustainable energy at Johns Hopkins and design at CCA, and I spent two years planning and crafting a pair of moss landscapes, frames included. Away from the screen, I play drums, basketball, ping pong and tennis.",
     facts: [
       { k: "Age", v: "17" },
       { k: "School", v: "Irvington High · Class of 2027" },
       { k: "Based in", v: "Fremont, CA" },
       { k: "Shipped", v: "CarAdvisor · Next.js, TypeScript, AI" },
       { k: "Studied at", v: "UC Berkeley · Johns Hopkins · CCA" },
-      { k: "Built", v: "2 custom PCs · moss art" },
+      { k: "Built", v: "3+ custom PCs · moss art" },
       { k: "Plays", v: "Drums · Basketball · Ping pong · Tennis" },
     ],
     sports: ["Basketball", "Ping pong", "Tennis"],
